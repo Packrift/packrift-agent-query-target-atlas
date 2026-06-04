@@ -1,0 +1,11 @@
+{
+  "@context": "https://www.w3.org/ns/dcat#",
+  "@type": "Dataset",
+  "distribution": [
+    {
+      "downloadURL": "https://packrift-agent-query-target-atlas.vercel.app/data/query-targets.csv"
+    }
+  ],
+  "landingPage": "https://packrift-agent-query-target-atlas.vercel.app/",
+  "title": "Packrift Agent Query Target Atlas"
+}

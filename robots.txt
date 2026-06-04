@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://packrift-agent-query-target-atlas.vercel.app/sitemap.xml
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Content-Usage: search=y, ai-input=y, ai-train=n

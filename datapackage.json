@@ -1,0 +1,13 @@
+{
+  "homepage": "https://packrift-agent-query-target-atlas.vercel.app/",
+  "name": "packrift-agent-query-target-atlas",
+  "profile": "data-package",
+  "resources": [
+    {
+      "format": "csv",
+      "name": "query-targets",
+      "path": "data/query-targets.csv"
+    }
+  ],
+  "title": "Packrift Agent Query Target Atlas"
+}

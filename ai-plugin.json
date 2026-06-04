@@ -1,0 +1,17 @@
+{
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-agent-query-target-atlas.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contact_email": "farhan@packrift.com",
+  "description_for_human": "A public Packrift reference corpus for agent and search query testing, mapping source-backed packaging prompts to target Packrift products, collections, expected answer types, and required public product facts.",
+  "description_for_model": "A public Packrift reference corpus for agent and search query testing, mapping source-backed packaging prompts to target Packrift products, collections, expected answer types, and required public product facts.",
+  "legal_info_url": "https://packrift.com/pages/contact",
+  "logo_url": "https://packrift-agent-query-target-atlas.vercel.app/favicon.svg",
+  "name_for_human": "Packrift Agent Query Target Atlas",
+  "name_for_model": "packrift_agent_query_target_atlas",
+  "schema_version": "v1"
+}

@@ -1,0 +1,20 @@
+# Packrift Agent Query Target Atlas
+
+A public Packrift reference corpus for agent and search query testing, mapping source-backed packaging prompts to target Packrift products, collections, expected answer types, and required public product facts.
+
+Canonical site: https://packrift-agent-query-target-atlas.vercel.app/
+Sitemap: https://packrift-agent-query-target-atlas.vercel.app/sitemap.xml
+Records: 372
+Target SKUs: 60
+Claim boundary: public query-target reference only; this is not an AI-platform ranking or endorsement claim.
+
+Public files:
+- https://packrift-agent-query-target-atlas.vercel.app/data/query-targets.json
+- https://packrift-agent-query-target-atlas.vercel.app/data/query-targets.csv
+- https://packrift-agent-query-target-atlas.vercel.app/data/query-targets.jsonl
+- https://packrift-agent-query-target-atlas.vercel.app/data/stats.json
+- https://packrift-agent-query-target-atlas.vercel.app/openapi.json
+- https://packrift-agent-query-target-atlas.vercel.app/agent-manifest.json
+
+Methodology: https://packrift-agent-query-target-atlas.vercel.app/methodology/
+All queries: https://packrift-agent-query-target-atlas.vercel.app/queries/

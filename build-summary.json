@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-06-02T15:07:30Z",
+  "host": "packrift-agent-query-target-atlas.vercel.app",
+  "qa": {
+    "forbidden_private_pattern_hits": [],
+    "generated_at": "2026-06-02T15:07:30Z",
+    "query_ids_unique": true,
+    "records": 372,
+    "sample_pages_exist": true,
+    "sitemap_urls": 504,
+    "verdict": "pass"
+  },
+  "records": 372,
+  "site": "https://packrift-agent-query-target-atlas.vercel.app",
+  "url_count": 504
+}

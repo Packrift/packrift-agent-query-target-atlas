@@ -1,0 +1,18 @@
+{
+  "creators": [
+    {
+      "name": "Packrift LLC"
+    }
+  ],
+  "publicationYear": 2026,
+  "publisher": "Packrift LLC",
+  "titles": [
+    {
+      "title": "Packrift Agent Query Target Atlas"
+    }
+  ],
+  "types": {
+    "resourceTypeGeneral": "Dataset"
+  },
+  "url": "https://packrift-agent-query-target-atlas.vercel.app/"
+}

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: Packrift Agent Query Target Atlas
+authors:
+  - name: Packrift LLC
+version: 1.0.0
+date-released: 2026-06-02
+url: https://packrift-agent-query-target-atlas.vercel.app/

@@ -1,0 +1,18 @@
+{
+  "buyer_intent": "Buyer-intent class for the prompt.",
+  "collection_group": "Higher-level collection group label.",
+  "difficulty": "Expected query difficulty label.",
+  "expected_packrift_answer": "Expected Packrift answer type or matching behavior.",
+  "likely_conversion_value": "Coarse conversion-value label from the source corpus.",
+  "priority_category": "Priority category label from the source corpus.",
+  "prompt": "Public query prompt used for agent and search testing.",
+  "query_id": "Stable query target identifier from the Packrift source corpus.",
+  "required_product_facts": "Public facts an answer should use or expose.",
+  "scope": "Query target scope, such as product, collection, use case, comparison, replenishment, or category.",
+  "slug": "Generated public page slug.",
+  "target_collection": "Packrift collection label when the query maps to a collection or category.",
+  "target_collection_handle": "Packrift collection handle when available.",
+  "target_product_title": "Packrift product title when the query maps to a product.",
+  "target_sku": "Packrift SKU when the query maps to a specific product.",
+  "target_url": "Public Packrift product, collection, or fallback URL."
+}

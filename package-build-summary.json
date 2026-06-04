@@ -1,0 +1,37 @@
+{
+  "built_at": "2026-06-04T02:30:00Z",
+  "destination_label": "current-agent-query-target-atlas-github-source-2026-06-04-0230-utc",
+  "source_label": "already-live Packrift Agent Query Target Atlas static output",
+  "canonical_atlas": "https://packrift-agent-query-target-atlas.vercel.app/",
+  "repository": "https://github.com/Packrift/packrift-agent-query-target-atlas",
+  "records": 372,
+  "target_skus": 60,
+  "sitemap_urls": 504,
+  "excluded_dirs": [
+    ".git",
+    ".vercel",
+    "__pycache__"
+  ],
+  "excluded_exact": [
+    "checksums.sha256",
+    "data/local-qa.json",
+    "package.json",
+    "vercel.json",
+    ".vercelignore",
+    ".gitignore"
+  ],
+  "excluded_prefixes": [
+    "STATUS-",
+    "public-route-verification-",
+    "post-publish-",
+    "indexnow-",
+    "llmtxt-",
+    "agent-manifest-resubmit-",
+    "github-public-readbacks-",
+    "package-validation-",
+    "swh-"
+  ],
+  "excluded_globs": [
+    "*.py"
+  ]
+}

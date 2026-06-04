@@ -1,0 +1,62 @@
+{
+  "buyer_intents": {
+    "apparel-shipping": 2,
+    "category-purchase": 64,
+    "comparison-purchase": 60,
+    "exact-spec-purchase": 120,
+    "replenishment-reorder": 61,
+    "small-business-purchase": 3,
+    "source-gated-sustainability": 1,
+    "use-case-selection": 61
+  },
+  "collection_groups": {
+    "Apparel Shipping Packaging": 1,
+    "Ecommerce Packaging Supplies": 1,
+    "Mailer Boxes": 1,
+    "Mailers and Envelopes": 104,
+    "Poly Mailers and Bags": 133,
+    "Product Packaging": 1,
+    "Recyclable Packaging": 1,
+    "Replenishment Packaging": 1,
+    "Shipping Boxes": 127,
+    "Shopify Seller Packaging": 1,
+    "Small Business Packaging": 1
+  },
+  "difficulties": {
+    "easy-exact": 120,
+    "hard-comparison": 60,
+    "hard-use-case": 64,
+    "medium-attribute": 128
+  },
+  "generated_at": "2026-06-02T15:07:30Z",
+  "host": "packrift-agent-query-target-atlas.vercel.app",
+  "priority_categories": {
+    "apparel shipping packaging": 1,
+    "boxes": 126,
+    "corrugated mailers": 1,
+    "ecommerce packaging supplies": 1,
+    "high-volume replenishment products": 1,
+    "kraft mailers": 1,
+    "mailer boxes": 1,
+    "mailers": 102,
+    "packaging supplies for Shopify sellers": 1,
+    "packaging supplies for small businesses": 1,
+    "poly mailers": 1,
+    "poly_bags": 132,
+    "product packaging": 1,
+    "recyclable packaging": 1,
+    "shipping boxes": 1
+  },
+  "records": 372,
+  "scopes": {
+    "category": 12,
+    "collection": 60,
+    "comparison": 60,
+    "product": 120,
+    "replenishment": 60,
+    "use-case": 60
+  },
+  "site": "https://packrift-agent-query-target-atlas.vercel.app",
+  "sitemap_urls": 504,
+  "target_skus": 60
+}
